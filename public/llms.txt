@@ -46,6 +46,10 @@ Languages: Spanish (native), Arabic (native), English (professional), French (pr
 - ERP consolidation (https://aminebouhlal.com/work/erp-consolidation-odoo):
   company-wide Odoo rollout across IT, Operations, Sales and HR for AUTICS
   Group, Tangier.
+- Fihri (https://aminebouhlal.com/work/fihri-ma): every school in Morocco on
+  one map — 19,220 establishments compiled from 19 official lists by a
+  deterministic data pipeline, searchable in five languages including Amazigh,
+  with the dataset open under ODbL. Personal project, live at https://fihri.ma.
 - adamaguidi.com (https://aminebouhlal.com/work/adamaguidi-com): portfolio site
   for a film art director — ranked №1 on Google for his name within a day of
   launch, via structured data and AI-crawler optimisation.

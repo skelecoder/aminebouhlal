@@ -42,7 +42,7 @@ export type CaseStudy = {
   outcome: string;
   metrics: { value: string; label: string }[];
   stack: string[];
-  diagram: "desk" | "voice" | "finance" | "city" | "erp" | "web";
+  diagram: "desk" | "voice" | "finance" | "city" | "erp" | "data" | "web";
   diagramCaption: string;
 };
 
@@ -166,6 +166,30 @@ export const caseStudies: CaseStudy[] = [
     diagram: "erp",
     diagramCaption:
       "Staged consolidation: legacy tools per department migrated onto one Odoo core, with API integrations for the systems that remained.",
+  },
+  {
+    slug: "fihri-ma",
+    title: "Every school in Morocco on one map",
+    client: "Fihri — independent open-data project, Morocco",
+    context: "Personal project — data pipeline, design, build",
+    period: "2026",
+    summary:
+      "19,220 schools — public, private, foreign and vocational — compiled from 19 official lists into one open dataset, and a map you can search in five languages, Amazigh included.",
+    challenge:
+      "Morocco publishes its schools as separate lists on data.gov.ma, one per ministry and level, with no establishment code, no coordinates, and place names cut short by column widths. Foreign schools are not on them at all. There was no single place to find a school, or to see what a commune or a province has.",
+    approach:
+      "A deterministic eight-step pipeline: it fetches the official lists with their date and checksum, normalises names, and resolves every row to the official administrative codes of the national statistics office (HCP); the build stops if one does not resolve. Schools found under the same name in the same commune in OpenStreetMap or the State's geoportal get their exact position, and identifiers stay stable from one edition to the next. On top, a map-first site: a search that drives the map, and an address and a shareable picture for every school, place, search and chart.",
+    outcome:
+      "Live at fihri.ma. Every school card says where it comes from: the official list, its edition and its row. Where a school is known only to its commune, the map says so instead of guessing. The dataset can be downloaded under the Open Database License.",
+    metrics: [
+      { value: "19,220", label: "establishments, from 19 official lists" },
+      { value: "5", label: "languages, Amazigh in Tifinagh included" },
+      { value: "0", label: "unresolved places — the build stops otherwise" },
+    ],
+    stack: ["Next.js", "TypeScript", "MapLibre GL", "OpenStreetMap", "Vercel"],
+    diagram: "data",
+    diagramCaption:
+      "Nineteen official lists through one reproducible pipeline into a versioned open dataset: the map, a page per school and the download all read from it.",
   },
   {
     slug: "adamaguidi-com",

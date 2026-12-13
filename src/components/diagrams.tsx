@@ -223,7 +223,35 @@ export function WebDiagram() {
   );
 }
 
-export function CaseDiagram({ kind }: { kind: "desk" | "voice" | "finance" | "city" | "erp" | "web" }) {
+export function DataDiagram() {
+  return (
+    <svg viewBox="0 0 680 240" className="w-full" role="img" aria-label="Open-data pipeline: official school lists, foreign ministries' lists and mapped positions go through an eight-step deterministic pipeline into a versioned open dataset, which feeds the map and search, a page per school, and the download.">
+      <text x={90} y={16} textAnchor="middle" className="d-tag">
+        19 OFFICIAL LISTS
+      </text>
+      <Node x={20} y={28} w={140} h={42} title="MENPS · MESRSI" sub="data.gov.ma" dashed />
+      <Node x={20} y={99} w={140} h={42} title="FOREIGN MINISTRIES" sub="mission schools" dashed />
+      <Node x={20} y={170} w={140} h={42} title="OSM · GEOPORTAL" sub="exact positions" dashed />
+      <Flow d="M160 49 C 180 49 180 120 200 120" />
+      <Flow d="M160 120 H200" />
+      <Flow d="M160 191 C 180 191 180 120 200 120" />
+      <Node x={200} y={88} w={130} h={64} title="8-STEP PIPELINE" sub="deterministic" accent />
+      <text x={265} y={172} textAnchor="middle" className="d-tag">
+        0 UNRESOLVED
+      </text>
+      <Flow d="M330 120 H365" />
+      <Node x={365} y={92} w={110} h={56} title="OPEN DATASET" sub="versioned · ODbL" />
+      <Flow d="M475 120 C 497 120 497 49 520 49" />
+      <Flow d="M475 120 H520" />
+      <Flow d="M475 120 C 497 120 497 191 520 191" />
+      <Node x={520} y={28} w={140} h={42} title="MAP & SEARCH" sub="5 languages" />
+      <Node x={520} y={99} w={140} h={42} title="PAGE PER SCHOOL" sub="address · share image" />
+      <Node x={520} y={170} w={140} h={42} title="DOWNLOAD" sub="CSV · JSONL" />
+    </svg>
+  );
+}
+
+export function CaseDiagram({ kind }: { kind: "desk" | "voice" | "finance" | "city" | "erp" | "data" | "web" }) {
   switch (kind) {
     case "desk":
       return <DeskDiagram />;
@@ -235,6 +263,8 @@ export function CaseDiagram({ kind }: { kind: "desk" | "voice" | "finance" | "ci
       return <CityDiagram />;
     case "erp":
       return <ErpDiagram />;
+    case "data":
+      return <DataDiagram />;
     case "web":
       return <WebDiagram />;
   }
