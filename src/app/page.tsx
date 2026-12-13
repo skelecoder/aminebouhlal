@@ -20,9 +20,9 @@ export default function Home() {
       "@type": "Person",
       "@id": `${site.url}/#person`,
       name: site.name,
-      jobTitle: "Solutions Architect",
+      jobTitle: site.title,
       description:
-        "Solutions architect specialising in agentic AI, cloud platforms and digital transformation. 8+ years delivering production systems across Europe, Africa and North America.",
+        "Senior AI & cloud solutions specialist in agentic AI, cloud platforms and digital transformation. 8+ years delivering production systems across Europe, Africa and North America.",
       url: site.url,
       image: `${site.url}/amine-bouhlal-bw.jpg`,
       email: `mailto:${site.email}`,

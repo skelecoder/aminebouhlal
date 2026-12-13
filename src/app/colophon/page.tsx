@@ -16,7 +16,7 @@ const decisions = [
   },
   {
     title: "Diagrams are the imagery",
-    text: "A solutions architect's work product is the system diagram, so the site's visuals are hand-coded, animated SVG architecture diagrams — each case study rendered in the same visual language, a few kilobytes each, no stock photography.",
+    text: "The work product of solution architecture is the system diagram, so the site's visuals are hand-coded, animated SVG architecture diagrams — each case study rendered in the same visual language, a few kilobytes each, no stock photography.",
   },
   {
     title: "One content model",

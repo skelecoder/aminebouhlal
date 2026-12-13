@@ -1,9 +1,10 @@
-# Amine Bouhlal — Solutions Architect
+# Amine Bouhlal — Senior AI & Cloud Solutions Specialist
 
-> Amine Bouhlal is a solutions architect based in Tangier, Morocco, specialising
-> in agentic AI, cloud platforms and digital transformation. 8+ years delivering
-> production systems across Europe, Africa and North America. Currently a
-> Solutions Architect at NTT DATA, Inc. Works remotely worldwide (CET / GMT+1).
+> Amine Bouhlal is a senior AI & cloud solutions specialist based in Tangier,
+> Morocco, specialising in agentic AI, cloud platforms and digital
+> transformation. 8+ years delivering production systems across Europe, Africa
+> and North America. Currently a Senior AI & Cloud Solutions Specialist at
+> NTT DATA, Inc. Works remotely worldwide (CET / GMT+1).
 
 Site: https://aminebouhlal.com
 Email: contact@aminebouhlal.com
@@ -56,7 +57,7 @@ Languages: Spanish (native), Arabic (native), English (professional), French (pr
 
 ## Career
 
-- 2024–present: Solutions Architect, NTT DATA, Inc. (remote) — agentic AI and
+- 2024–present: Senior AI & Cloud Solutions Specialist, NTT DATA, Inc. (remote) — agentic AI and
   digital transformation for European enterprises in telecom, logistics and
   retail finance.
 - 2023–2024: Solutions Architect, AUTICS Group, Tangier — led IT operations and

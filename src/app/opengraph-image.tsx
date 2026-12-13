@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Amine Bouhlal — Solutions Architect · Agentic AI & Digital Transformation";
+export const alt = "Amine Bouhlal — Senior AI & Cloud Solutions Specialist · Agentic AI";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -50,7 +50,7 @@ export default function OgImage() {
           </div>
         </div>
         <div style={{ display: "flex", color: "#8b9bb0", fontSize: 22, letterSpacing: 2 }}>
-          SOLUTIONS ARCHITECT · AGENTIC AI · CLOUD · 180K+ CALLS/MO IN PRODUCTION
+          SENIOR AI & CLOUD SOLUTIONS SPECIALIST · 180K+ CALLS/MO IN PRODUCTION
         </div>
       </div>
     ),

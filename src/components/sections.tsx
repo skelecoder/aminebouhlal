@@ -22,7 +22,7 @@ export function Hero() {
       <div className="flex flex-col items-start gap-10 lg:flex-row lg:items-center lg:justify-between">
         <div>
           <p className="mb-5 font-mono text-[11px] tracking-[0.22em] text-accent uppercase">
-            {site.name} · Solutions Architect · Agentic AI · {site.location}
+            {site.name} · {site.title} · {site.location}
           </p>
           <h1 className="max-w-3xl font-display text-4xl leading-tight font-medium tracking-tight text-ink sm:text-6xl">
             <span className="sr-only">{site.name} — </span>I turn business problems into{" "}

@@ -3,10 +3,10 @@
 
 export const site = {
   name: "Amine Bouhlal",
-  title: "Solutions Architect",
+  title: "Senior AI & Cloud Solutions Specialist",
   tagline: "I turn business problems into systems that ship.",
   positioning:
-    "Solutions architect for agentic AI, cloud platforms and enterprise integration — eight-plus years across Europe, Africa and North America, hands-on from discovery to production.",
+    "Senior AI & cloud solutions specialist for agentic AI, cloud platforms and enterprise integration — eight-plus years across Europe, Africa and North America, hands-on from discovery to production.",
   url: "https://aminebouhlal.com",
   email: "contact@aminebouhlal.com",
   linkedin: "https://www.linkedin.com/in/amine-bouhlal",
@@ -51,7 +51,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "multi-agent-service-desk",
     title: "A multi-agent service desk on Google's agent platform",
     client: "NTT DATA — internal IT, enterprise scale",
-    context: "Solutions Architect — architecture owner",
+    context: "Senior AI & Cloud Solutions Specialist — architecture owner",
     period: "2026 — in delivery",
     summary:
       "An AI-first IT service desk on the Gemini Enterprise Agent Platform: a triage orchestrator delegating to specialised agents over A2A, layered above existing ITSM systems — which stay untouched as systems of record.",
@@ -75,7 +75,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "voice-ai-at-logistics-scale",
     title: "Voice AI at logistics scale",
     client: "A European parcel-logistics leader",
-    context: "Delivered as Solutions Architect at NTT DATA",
+    context: "Delivered as Senior AI & Cloud Solutions Specialist at NTT DATA",
     period: "2024 — present",
     summary:
       "A production voice-AI agent answering 180,000+ customer calls per month — parcel tracking, delivery changes and claims, end to end.",
@@ -99,7 +99,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "conversational-ai-for-consumer-finance",
     title: "Conversational AI for consumer finance",
     client: "The consumer-finance arm of a major European retail group",
-    context: "Delivered as Solutions Architect at NTT DATA",
+    context: "Delivered as Senior AI & Cloud Solutions Specialist at NTT DATA",
     period: "2024 — present",
     summary:
       "Customer-experience agents on Google's Gemini Enterprise — contact-centre automation and cognitive assistance for a card-and-credit business.",
@@ -243,7 +243,7 @@ export const approach = [
 export const experience = [
   {
     period: "2024 — present",
-    role: "Solutions Architect",
+    role: "Senior AI & Cloud Solutions Specialist",
     org: "NTT DATA, Inc.",
     where: "Remote",
     text: "Agentic-AI and digital-transformation solutions for European enterprises in telecom, logistics and retail finance. Full lifecycle: discovery, solution design, architecture, deployment.",
@@ -402,7 +402,7 @@ export const footprint = {
 export const faq = [
   {
     q: "Who is Amine Bouhlal?",
-    a: "Amine Bouhlal is a solutions architect based in Tangier, Morocco, specialising in agentic AI, cloud platforms and digital transformation. He has 8+ years of experience delivering systems for enterprises across Europe, Africa and North America, and currently works as a Solutions Architect at NTT DATA.",
+    a: "Amine Bouhlal is a senior AI & cloud solutions specialist based in Tangier, Morocco, specialising in agentic AI, cloud platforms and digital transformation. He has 8+ years of experience delivering systems for enterprises across Europe, Africa and North America, and currently works as a Senior AI & Cloud Solutions Specialist at NTT DATA.",
   },
   {
     q: "What does Amine Bouhlal do?",

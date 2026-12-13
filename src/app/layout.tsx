@@ -12,13 +12,14 @@ const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrai
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — Solutions Architect · Agentic AI & Digital Transformation`,
+    default: `${site.name} — ${site.title}`,
     template: `%s — ${site.name}`,
   },
   description:
-    "Solutions architect in Tangier, Morocco — agentic AI, cloud platforms and enterprise integration. 8+ years delivering production systems across Europe, Africa and North America, including a voice agent handling 180,000+ calls a month.",
+    "Senior AI & cloud solutions specialist in Tangier, Morocco — agentic AI, cloud platforms and enterprise integration. 8+ years delivering production systems across Europe, Africa and North America, including a voice agent handling 180,000+ calls a month.",
   keywords: [
     "Amine Bouhlal",
+    "AI & cloud solutions specialist",
     "solutions architect",
     "agentic AI",
     "digital transformation",
@@ -38,14 +39,14 @@ export const metadata: Metadata = {
     type: "website",
     url: site.url,
     siteName: site.name,
-    title: `${site.name} — Solutions Architect`,
+    title: `${site.name} — ${site.title}`,
     description:
       "I turn business problems into systems that ship. Agentic AI, cloud platforms, enterprise integration — hands-on from discovery to production.",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — Solutions Architect`,
+    title: `${site.name} — ${site.title}`,
     description:
       "I turn business problems into systems that ship. Agentic AI, cloud platforms, enterprise integration.",
   },
