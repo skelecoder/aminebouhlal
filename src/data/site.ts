@@ -8,7 +8,7 @@ export const site = {
   positioning:
     "Solutions architect for agentic AI, cloud platforms and enterprise integration — eight-plus years across Europe, Africa and North America, hands-on from discovery to production.",
   url: "https://aminebouhlal.com",
-  email: "abouhlal@gmail.com",
+  email: "contact@aminebouhlal.com",
   linkedin: "https://www.linkedin.com/in/amine-bouhlal",
   whatsapp: "https://wa.me/212666591918",
   location: "Tangier, Morocco",
@@ -390,7 +390,7 @@ export const faq = [
   },
   {
     q: "Is Amine Bouhlal available for consulting?",
-    a: "Amine works remotely from Tangier, Morocco (CET/GMT+1) and has delivered for clients across Europe and North America. The fastest way to reach him is email at abouhlal@gmail.com or LinkedIn.",
+    a: "Amine works remotely from Tangier, Morocco (CET/GMT+1) and has delivered for clients across Europe and North America. The fastest way to reach him is email at contact@aminebouhlal.com or LinkedIn.",
   },
   {
     q: "What languages does Amine Bouhlal speak?",
